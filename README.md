@@ -52,8 +52,8 @@ someApexMethod()
 
 -   `.label(string)`: Sets the toast's title. Defaults based on variant (e.g., 'Error' for `showError`).
 -   `.message(string | object | object[])`: Sets the toast's message. It automatically reduces Salesforce errors via `c/errorService`.
--   `.pester()`: Sets the mode to 'pester' (the toast remains on screen until the user dismisses it).
--   `.sticky()`: Sets the mode to 'sticky' (the toast remains on screen until the user dismisses it, and it isn't automatically dismissed).
+-   `.sticky()`: Sets the mode to 'sticky' (the toast remains on screen until the user dismisses it). Without it the mode is 'dismissible'.
+-   `.pester()`: Sets the mode to 'pester'. `lightning/toast` documents only 'dismissible' and 'sticky', so use one of those.
 -   `.showSuccess()`: Shows a success toast.
 -   `.showInfo()`: Shows an info toast.
 -   `.showWarning()`: Shows a warning toast.
