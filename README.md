@@ -59,6 +59,16 @@ someApexMethod()
 -   `.showWarning()`: Shows a warning toast.
 -   `.showError()`: Shows an error toast.
 
+## AI Skills
+
+A skill that teaches AI coding agents (Claude Code, Cursor, Codex, GitHub Copilot) how to show toasts and handle errors with these modules:
+
+```bash
+npx skills add beyond-the-cloud-dev/lwc-utils
+```
+
+The files are in [`skills`](./skills).
+
 # License notes:
 
 - For proper license management each repository should contain LICENSE file similar to this one.
